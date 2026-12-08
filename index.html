@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llave de fa.</title>
+<meta name="claude:search" content="Landing page de la marca llave de fa.: portada negra con su logo, una llave de fa dentro de un óvalo, y el slogan; luego productos disponibles y no disponibles (cuerdas D'Addario para guitarra) y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir, y cada producto como una funda con un vinilo asomando. Parecida al sitio de una tienda de música independiente o a la ficha de un disco.">
+<meta name="description" content="llave de fa.: donde nace el dolor, nace la música. Cuerdas para guitarra eléctrica y acústica.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Instrument+Serif&display=swap">
+<style>
+/* VOICE   ocasión: página de marca íntima y callada; emo indie, pero ordenada como un negocio serio
+   IDEA    un lanzamiento en vinilo: la portada es la carátula, cada producto es una funda con su disco dentro (o sin él), el contacto es la contratapa
+   PICTURE el logo de llave de fa en grande sobre su propio negro; cada funda con el vinilo asomando
+   COLOUR  negro #000 de carátula, papel beige #e9e1d2, blanco hueso #f6f2ea, tinta #161412; el rosa y el dorado viven solo en el logo
+   TYPE    Instrument Serif (títulos) + Courier Prime (texto, como las notas de un disco)
+   LAYOUT  laptop: nav, logo al centro, slogan abajo (frase a la izquierda, línea y botón a la derecha); filas de producto: funda, texto, ficha. móvil: logo, slogan, botón; cada fila se apila */
+:root{color-scheme:light;--negro:#000;--tinta:#161412;--beige:#e9e1d2;--hueso:#f6f2ea;--gris:#5e574e;--linea:rgba(22,20,18,.16);--claro:#efe8db;--tenue:#b9af9e;--rosa:#f4c5d1;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"Courier Prime","Courier New",Courier,monospace;--grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .08 .12 0 0 0 -.02'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+/* paleta fija de la marca: se ve igual con tema claro u oscuro */
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--beige);color:var(--tinta);font:16px/1.6 var(--mono);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+::selection{background:var(--rosa);color:#000}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:100%;max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+
+/* portada */
+.portada{display:flex;flex-direction:column;row-gap:clamp(12px,2vw,24px);background:var(--negro);color:var(--claro);color-scheme:dark;padding:0 max(5vw,16px) clamp(32px,5vw,64px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:10px}
+.marca{font:400 28px/1 var(--serif);letter-spacing:-.01em;color:#fff;text-decoration:none;padding-block:8px}
+.nav ul{display:flex;gap:clamp(14px,2.6vw,36px);margin:0;padding:0;list-style:none}
+.nav li a{display:inline-block;padding:12px 0;font-size:15px;color:var(--tenue);text-decoration:none}
+.nav li a:hover{color:var(--claro);text-decoration:underline;text-underline-offset:6px}
+.logo{width:clamp(280px,min(92vw,(100vh - 440px)*1.49),900px);width:clamp(280px,min(92vw,(100svh - 440px)*1.49),900px);margin-inline:auto}
+.lema{display:grid;gap:20px clamp(24px,4vw,64px);align-items:end}
+h1{margin:0;font:400 clamp(2.2rem,1.1rem + 4.6vw,4.75rem)/1.02 var(--serif);letter-spacing:-.02em;color:#fff}
+h1 .l{display:block}
+.sub{margin:0 0 20px;max-width:34ch;font-size:17px;line-height:1.55;color:var(--tenue)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--claro);color:#000;font:700 15px/1 var(--mono);text-decoration:none;transition:background-color .2s}
+.btn:hover{background:#fff}
+@media(min-width:900px){.portada{min-height:min(100svh,940px)}.logo{width:clamp(320px,min(92vw,(100vh - 360px)*1.49),900px);width:clamp(320px,min(92vw,(100svh - 360px)*1.49),900px);margin-block:auto}.lema{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}.lema>div{justify-self:end}}
+
+/* productos: cada fila es una funda con su disco */
+.papel{background-color:var(--beige);background-image:var(--grano)}
+.agotados{background-color:var(--hueso);background-image:var(--grano)}
+.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 40px;margin-bottom:clamp(24px,3.5vw,40px)}
+h2{margin:0;font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1.05 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.cuenta{display:flex;align-items:baseline;gap:10px;margin:0;color:var(--gris);font-size:15px;white-space:nowrap}
+.cuenta b{font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1 var(--serif);color:var(--tinta)}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--linea)}
+.prod:last-child{border-bottom:1px solid var(--linea)}
+.media{grid-row:1/3;position:relative;width:100%;max-width:440px;aspect-ratio:1.316}
+.info,.specs{grid-column:2}
+.funda{position:absolute;top:0;bottom:0;left:0;z-index:1;width:76%;background:#fff;box-shadow:0 0 0 1px rgba(22,20,18,.08),0 16px 26px -20px rgba(22,20,18,.6)}
+.funda img{width:100%;height:100%;object-fit:cover}
+.disco{position:absolute;top:3%;left:16.7%;width:71.4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle closest-side,#0d0c0b 0 3%,var(--beige) 3.5% 32%,#26221e 32.5% 34%,#161412 34.5% 40%,transparent 40.5% 95.5%,#0f0e0d 96%),conic-gradient(from 25deg,transparent 0deg,rgba(255,255,255,.13) 28deg,transparent 58deg 180deg,rgba(255,255,255,.07) 212deg,transparent 242deg),repeating-radial-gradient(circle,#161412 0 1.4px,#221f1c 1.4px 2.8px);box-shadow:0 12px 24px -16px rgba(0,0,0,.7);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.prod:hover .disco,.prod:focus-within .disco{transform:translateX(15%) rotate(60deg)}
+.agotado .disco{background:none;box-shadow:none;border:1.5px dashed rgba(22,20,18,.38)}
+.agotado:hover .disco,.agotado:focus-within .disco{transform:none}
+.agotado .funda img{filter:grayscale(1) contrast(.9);opacity:.82}
+.cinta{position:absolute;z-index:2;top:7%;left:-4%;padding:8px 20px 7px;background:rgba(233,225,210,.96);color:var(--tinta);font:700 14px/1 var(--mono);transform:rotate(-8deg);clip-path:polygon(3% 0,97% 0,100% 30%,97.5% 55%,100% 80%,97% 100%,3% 100%,0 76%,2.5% 50%,0 24%)}
+.estado{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 6px;border-radius:999px;background:var(--tinta);color:var(--beige);font:700 13px/1 var(--mono)}
+.estado::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.agotado .estado{background:none;color:var(--gris);box-shadow:inset 0 0 0 1px currentColor}
+.agotado .estado::before{background:none;box-shadow:inset 0 0 0 1.5px currentColor}
+h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif);letter-spacing:-.01em}
+.info p{margin:0 0 6px;max-width:36ch}
+.mas{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.mas:hover{text-decoration-thickness:2px}
+.specs{display:grid;grid-template-columns:max-content minmax(0,1fr);margin:0;font-size:15px}
+.specs dt,.specs dd{margin:0;padding:9px 0;border-bottom:1px dashed var(--linea)}
+.specs dt{padding-right:20px;color:var(--gris)}
+.specs dt:first-of-type,.specs dt:first-of-type+dd{border-top:1px dashed var(--linea)}
+.vacio{margin:0;padding:28px 0;border-block:1px solid var(--linea);color:var(--gris)}
+@media(min-width:1000px){.prod{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,.9fr)}.media{grid-row:auto}.info,.specs{grid-column:auto}}
+@media(max-width:600px){.prod{grid-template-columns:minmax(0,1fr)}.media{grid-row:auto;max-width:400px}.info,.specs{grid-column:auto}}
+
+/* contratapa: contacto y pie */
+.contacto{background:var(--negro);color:var(--claro);color-scheme:dark}
+.contacto h2{color:#fff}
+.cgrid{display:grid;gap:32px clamp(32px,6vw,96px);align-items:start}
+.cgrid p{margin:16px 0 0;max-width:40ch;color:var(--tenue)}
+.canales{margin:0;padding:0;list-style:none;border-top:1px solid rgba(239,232,219,.22)}
+.canales li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 16px;padding:14px 0 10px;border-bottom:1px solid rgba(239,232,219,.22)}
+.canales .et{font-size:14px;color:var(--tenue)}
+.canales a{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;text-decoration:none}
+.canales b{font:400 clamp(1.35rem,1rem + 1.6vw,2.4rem)/1.1 var(--serif);color:#fff;overflow-wrap:anywhere}
+.canales i{flex:none;display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(239,232,219,.4);border-radius:50%;font-style:normal;color:var(--claro);transition:background-color .2s,color .2s}
+.canales a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.canales a:hover i,.canales a:focus-visible i{background:var(--claro);color:#000}
+.copiar{position:relative;min-height:32px;padding:0 14px;border:1px solid rgba(239,232,219,.4);border-radius:999px;background:none;color:var(--claro);font:700 13px/1 var(--mono);cursor:pointer;transition:background-color .2s,color .2s}
+.copiar::before{content:"";position:absolute;inset:-6px -4px}
+.copiar:hover{background:var(--claro);color:#000}
+.pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;margin-top:clamp(48px,7vw,96px);padding-top:16px;border-top:1px solid rgba(239,232,219,.22);font-size:14px;color:var(--tenue)}
+.pie a:not(.marca){display:inline-block;padding:12px 0;text-decoration:none}
+.pie a:not(.marca):hover{color:var(--claro);text-decoration:underline;text-underline-offset:5px}
+@media(min-width:900px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+@media(max-width:600px){.nav .opt{display:none}.nav li a{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disco,.btn,.copiar,.canales i{transition:none}.prod:hover .disco,.prod:focus-within .disco{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="portada" id="inicio">
+  <nav class="nav wrap" aria-label="principal">
+    <a class="marca" href="#inicio">llave de fa.</a>
+    <ul>
+      <li><a href="#disponibles">productos</a></li>
+      <li class="opt"><a href="#agotados">agotados</a></li>
+      <li><a href="#contacto">contacto</a></li>
+    </ul>
+  </nav>
+
+  <img class="logo" src="img/logo-llave-de-fa.png" width="966" height="646" alt="Logo de llave de fa.: una llave de fa rosada dentro de un óvalo, entre dos ondas de sonido doradas">
+
+  <div class="lema wrap">
+    <h1><span class="sr">llave de fa. </span><span class="l">donde nace el dolor,</span> <span class="l">nace la música.</span></h1>
+    <div>
+      <p class="sub">llave de fa te acompaña en tus momentos más íntimos.</p>
+      <a class="btn" href="#disponibles">ver productos <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band papel" id="disponibles" aria-labelledby="t-disp">
+    <div class="wrap">
+      <div class="cab">
+        <h2 id="t-disp">productos disponibles</h2>
+        <p class="cuenta"><b id="n-disp">2</b> <span id="e-disp">en stock</span></p>
+      </div>
+      <div id="l-disp"></div>
+    </div>
+  </section>
+
+  <section class="band agotados" id="agotados" aria-labelledby="t-agot">
+    <div class="wrap">
+      <div class="cab">
+        <h2 id="t-agot">productos no disponibles</h2>
+        <p class="cuenta"><b id="n-agot">1</b> <span id="e-agot">agotado</span></p>
+      </div>
+      <div id="l-agot"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="band contacto" id="contacto">
+  <div class="wrap cgrid">
+    <div>
+      <h2>consultas y pedidos</h2>
+      <p>escríbenos para pedir tus cuerdas o preguntar cuándo vuelve lo agotado.</p>
+    </div>
+    <ul class="canales">
+      <li>
+        <span class="et">instagram</span>
+        <a href="https://www.instagram.com/llavedefacl/" target="_blank" rel="noopener" aria-label="instagram @llavedefacl, se abre en una pestaña nueva"><b>@llavedefacl</b><i aria-hidden="true">↗</i></a>
+      </li>
+      <li>
+        <span class="et">correo</span>
+        <button class="copiar" type="button" data-copiar="llavedefacl@gmail.com" aria-live="polite">copiar<span class="sr"> correo</span></button>
+        <a href="mailto:llavedefacl@gmail.com" aria-label="escribir un correo a llavedefacl@gmail.com"><b>llavedefacl@gmail.com</b><i aria-hidden="true">↗</i></a>
+      </li>
+    </ul>
+  </div>
+  <div class="wrap pie">
+    <a class="marca" href="#inicio">llave de fa.</a>
+    <span>© <span id="anio">2026</span></span>
+    <a href="#inicio">volver arriba ↑</a>
+  </div>
+</footer>
+
+<script>
+{
+  /* Catálogo. Para mover un producto entre secciones, cambia disponible: true / false. */
+  const productos = [
+    { nombre: 'NYXL 08–38', marca: "D'Addario", guitarra: 'eléctrica', calibre: '08–38', material: 'acero niquelado',
+      nota: 'calibre muy liviano para eléctrica: bends sin esfuerzo y digitación rápida.', img: 'img/nyxl-08-38.jpg', disponible: true },
+    { nombre: 'EZ910 85/15', marca: "D'Addario", guitarra: 'acústica', calibre: '11–52 (light)', material: 'bronce 85/15',
+      nota: 'sonido lleno y brillante para acústica. hechas en EE. UU.', img: 'img/ez910-85-15-11-52.jpg', disponible: true },
+    { nombre: 'XT 80/20', marca: "D'Addario", guitarra: 'acústica', calibre: '11–52', material: 'bronce 80/20 con recubrimiento',
+      nota: 'recubiertas para durar más sin perder el tacto natural.', img: 'img/xt-80-20-11-52.jpg', disponible: true }
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+  const fila = p => `
+    <article class="prod${p.disponible ? '' : ' agotado'}">
+      <div class="media">
+        <div class="disco" aria-hidden="true"></div>
+        <div class="funda">
+          <img src="${esc(p.img)}" width="800" height="800" decoding="async" alt="Cuerdas ${esc(p.marca)} ${esc(p.nombre)} para guitarra ${esc(p.guitarra)}">
+          ${p.disponible ? '' : '<span class="cinta" aria-hidden="true">agotado</span>'}
+        </div>
+      </div>
+      <div class="info">
+        <span class="estado">${p.disponible ? 'disponible' : 'agotado'}</span>
+        <h3>${esc(p.nombre)}</h3>
+        <p>${esc(p.nota)}</p>
+        <a class="mas" href="#contacto">${p.disponible ? 'consultar' : 'preguntar por reposición'} <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="specs">
+        <dt>marca</dt><dd>${esc(p.marca)}</dd>
+        <dt>guitarra</dt><dd>${esc(p.guitarra)}</dd>
+        <dt>calibre</dt><dd>${esc(p.calibre)}</dd>
+        <dt>material</dt><dd>${esc(p.material)}</dd>
+      </dl>
+    </article>`;
+
+  const pintar = (lista, sufijo, etiqueta, vacio) => {
+    document.getElementById('l-' + sufijo).innerHTML = lista.length ? lista.map(fila).join('') : `<p class="vacio">${vacio}</p>`;
+    document.getElementById('n-' + sufijo).textContent = lista.length;
+    document.getElementById('e-' + sufijo).textContent = etiqueta(lista.length);
+  };
+
+  pintar(productos.filter(p => p.disponible), 'disp', () => 'en stock',
+    'por ahora no hay productos disponibles. escríbenos y te contamos qué viene.');
+  pintar(productos.filter(p => !p.disponible), 'agot', n => n === 1 ? 'agotado' : 'agotados',
+    'por ahora no hay nada agotado: todo lo de arriba está en stock.');
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  /* copiar el correo: sirve aunque el navegador no abra la app de correo */
+  for (const btn of document.querySelectorAll('[data-copiar]')) {
+    const original = btn.innerHTML;
+    btn.addEventListener('click', async () => {
+      const texto = btn.dataset.copiar;
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(texto);
+        ok = true;
+      } catch {
+        const t = document.createElement('textarea');
+        t.value = texto;
+        t.setAttribute('readonly', '');
+        t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+        document.body.append(t);
+        t.select();
+        try { ok = document.execCommand('copy'); } catch { ok = false; }
+        t.remove();
+        btn.focus();
+      }
+      btn.textContent = ok ? 'copiado' : 'no se pudo copiar';
+      clearTimeout(btn.espera);
+      btn.espera = setTimeout(() => { btn.innerHTML = original; }, 2200);
+    });
+  }
+}
+</script>
+</body>
+</html>
