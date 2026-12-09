@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>llave de fa.</title>
-<meta name="claude:search" content="Landing page de la marca llave de fa.: portada negra con su logo, una llave de fa dentro de un óvalo, y el slogan; luego productos disponibles y no disponibles (cuerdas D'Addario para guitarra) y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir, y cada producto como una funda con un vinilo asomando. Parecida al sitio de una tienda de música independiente o a la ficha de un disco.">
-<meta name="description" content="llave de fa.: donde nace el dolor, nace la música. Cuerdas para guitarra eléctrica y acústica.">
+<meta name="claude:search" content="Landing page de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; luego los productos disponibles (cuerdas D'Addario para guitarra) y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir, y cada producto como una funda con un vinilo asomando. Parecida al sitio de una tienda de música independiente o a la ficha de un disco.">
+<meta name="description" content="llave de fa.: puro tono real. Cuerdas para guitarra eléctrica y acústica.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,11 +14,11 @@
 <style>
 /* VOICE   ocasión: página de marca íntima y callada; emo indie, pero ordenada como un negocio serio
    IDEA    un lanzamiento en vinilo: la portada es la carátula, cada producto es una funda con su disco dentro (o sin él), el contacto es la contratapa
-   PICTURE el logo de llave de fa en grande sobre su propio negro; cada funda con el vinilo asomando
-   COLOUR  negro #000 de carátula, papel beige #e9e1d2, blanco hueso #f6f2ea, tinta #161412; el rosa y el dorado viven solo en el logo
+   PICTURE el logo circular de llave de fa en grande sobre su propio negro; cada funda con el vinilo asomando
+   COLOUR  negro #000 de carátula, papel beige #e9e1d2, blanco hueso #f6f2ea, tinta #161412; el rosa y el celeste neón viven solo en el logo (el rosa también en la selección de texto)
    TYPE    Instrument Serif (títulos) + Courier Prime (texto, como las notas de un disco)
    LAYOUT  laptop: nav, logo al centro, slogan abajo (frase a la izquierda, línea y botón a la derecha); filas de producto: funda, texto, ficha. móvil: logo, slogan, botón; cada fila se apila */
-:root{color-scheme:light;--negro:#000;--tinta:#161412;--beige:#e9e1d2;--hueso:#f6f2ea;--gris:#5e574e;--linea:rgba(22,20,18,.16);--claro:#efe8db;--tenue:#b9af9e;--rosa:#f4c5d1;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"Courier Prime","Courier New",Courier,monospace;--grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .08 .12 0 0 0 -.02'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+:root{color-scheme:light;--negro:#000;--tinta:#161412;--beige:#e9e1d2;--hueso:#f6f2ea;--gris:#5e574e;--linea:rgba(22,20,18,.16);--claro:#efe8db;--tenue:#b9af9e;--rosa:#f5008f;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"Courier Prime","Courier New",Courier,monospace;--grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .08 .12 0 0 0 -.02'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
 /* paleta fija de la marca: se ve igual con tema claro u oscuro */
 :root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -39,18 +39,16 @@ a{color:inherit}
 .nav ul{display:flex;gap:clamp(14px,2.6vw,36px);margin:0;padding:0;list-style:none}
 .nav li a{display:inline-block;padding:12px 0;font-size:15px;color:var(--tenue);text-decoration:none}
 .nav li a:hover{color:var(--claro);text-decoration:underline;text-underline-offset:6px}
-.logo{width:clamp(280px,min(92vw,(100vh - 440px)*1.49),900px);width:clamp(280px,min(92vw,(100svh - 440px)*1.49),900px);margin-inline:auto}
+.logo{width:clamp(260px,min(92vw,100vh - 440px),620px);width:clamp(260px,min(92vw,100svh - 440px),620px);margin-inline:auto}
 .lema{display:grid;gap:20px clamp(24px,4vw,64px);align-items:end}
 h1{margin:0;font:400 clamp(2.2rem,1.1rem + 4.6vw,4.75rem)/1.02 var(--serif);letter-spacing:-.02em;color:#fff}
-h1 .l{display:block}
 .sub{margin:0 0 20px;max-width:34ch;font-size:17px;line-height:1.55;color:var(--tenue)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--claro);color:#000;font:700 15px/1 var(--mono);text-decoration:none;transition:background-color .2s}
 .btn:hover{background:#fff}
-@media(min-width:900px){.portada{min-height:min(100svh,940px)}.logo{width:clamp(320px,min(92vw,(100vh - 360px)*1.49),900px);width:clamp(320px,min(92vw,(100svh - 360px)*1.49),900px);margin-block:auto}.lema{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}.lema>div{justify-self:end}}
+@media(min-width:900px){.portada{min-height:min(100svh,940px)}.logo{width:clamp(300px,min(92vw,100vh - 360px),640px);width:clamp(300px,min(92vw,100svh - 360px),640px);margin-block:auto}.lema{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}.lema>div{justify-self:end}}
 
 /* productos: cada fila es una funda con su disco */
 .papel{background-color:var(--beige);background-image:var(--grano)}
-.agotados{background-color:var(--hueso);background-image:var(--grano)}
 .cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 40px;margin-bottom:clamp(24px,3.5vw,40px)}
 h2{margin:0;font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1.05 var(--serif);letter-spacing:-.02em;text-wrap:balance}
 .cuenta{display:flex;align-items:baseline;gap:10px;margin:0;color:var(--gris);font-size:15px;white-space:nowrap}
@@ -63,14 +61,8 @@ h2{margin:0;font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1.05 var(--serif);let
 .funda img{width:100%;height:100%;object-fit:cover}
 .disco{position:absolute;top:3%;left:16.7%;width:71.4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle closest-side,#0d0c0b 0 3%,var(--beige) 3.5% 32%,#26221e 32.5% 34%,#161412 34.5% 40%,transparent 40.5% 95.5%,#0f0e0d 96%),conic-gradient(from 25deg,transparent 0deg,rgba(255,255,255,.13) 28deg,transparent 58deg 180deg,rgba(255,255,255,.07) 212deg,transparent 242deg),repeating-radial-gradient(circle,#161412 0 1.4px,#221f1c 1.4px 2.8px);box-shadow:0 12px 24px -16px rgba(0,0,0,.7);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .prod:hover .disco,.prod:focus-within .disco{transform:translateX(15%) rotate(60deg)}
-.agotado .disco{background:none;box-shadow:none;border:1.5px dashed rgba(22,20,18,.38)}
-.agotado:hover .disco,.agotado:focus-within .disco{transform:none}
-.agotado .funda img{filter:grayscale(1) contrast(.9);opacity:.82}
-.cinta{position:absolute;z-index:2;top:7%;left:-4%;padding:8px 20px 7px;background:rgba(233,225,210,.96);color:var(--tinta);font:700 14px/1 var(--mono);transform:rotate(-8deg);clip-path:polygon(3% 0,97% 0,100% 30%,97.5% 55%,100% 80%,97% 100%,3% 100%,0 76%,2.5% 50%,0 24%)}
 .estado{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 6px;border-radius:999px;background:var(--tinta);color:var(--beige);font:700 13px/1 var(--mono)}
 .estado::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.agotado .estado{background:none;color:var(--gris);box-shadow:inset 0 0 0 1px currentColor}
-.agotado .estado::before{background:none;box-shadow:inset 0 0 0 1.5px currentColor}
 h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif);letter-spacing:-.01em}
 .info p{margin:0 0 6px;max-width:36ch}
 .mas{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
@@ -103,7 +95,7 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
 .pie a:not(.marca){display:inline-block;padding:12px 0;text-decoration:none}
 .pie a:not(.marca):hover{color:var(--claro);text-decoration:underline;text-underline-offset:5px}
 @media(min-width:900px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
-@media(max-width:600px){.nav .opt{display:none}.nav li a{font-size:14px}}
+@media(max-width:600px){.nav li a{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disco,.btn,.copiar,.canales i{transition:none}.prod:hover .disco,.prod:focus-within .disco{transform:none}}
 </style>
 </head>
@@ -114,17 +106,16 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
     <a class="marca" href="#inicio">llave de fa.</a>
     <ul>
       <li><a href="#disponibles">productos</a></li>
-      <li class="opt"><a href="#agotados">agotados</a></li>
       <li><a href="#contacto">contacto</a></li>
     </ul>
   </nav>
 
-  <img class="logo" src="img/logo-llave-de-fa.png" width="966" height="646" alt="Logo de llave de fa.: una llave de fa rosada dentro de un óvalo, entre dos ondas de sonido doradas">
+  <img class="logo" src="img/logo-llave-de-fa.jpg" width="1254" height="1254" alt="Logo de llave de fa.: un círculo neón rosado y celeste con una llave de fa rosada entre dos ondas de sonido celestes y el texto llave de fa, puro tono real">
 
   <div class="lema wrap">
-    <h1><span class="sr">llave de fa. </span><span class="l">donde nace el dolor,</span> <span class="l">nace la música.</span></h1>
+    <h1><span class="sr">llave de fa. </span>puro tono real.</h1>
     <div>
-      <p class="sub">llave de fa te acompaña en tus momentos más íntimos.</p>
+      <p class="sub">donde nace el dolor, nace la música. llave de fa te acompaña en tus momentos más íntimos.</p>
       <a class="btn" href="#disponibles">ver productos <span aria-hidden="true">↓</span></a>
     </div>
   </div>
@@ -135,19 +126,9 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
     <div class="wrap">
       <div class="cab">
         <h2 id="t-disp">productos disponibles</h2>
-        <p class="cuenta"><b id="n-disp">2</b> <span id="e-disp">en stock</span></p>
+        <p class="cuenta"><b id="n-disp">3</b> <span>en stock</span></p>
       </div>
       <div id="l-disp"></div>
-    </div>
-  </section>
-
-  <section class="band agotados" id="agotados" aria-labelledby="t-agot">
-    <div class="wrap">
-      <div class="cab">
-        <h2 id="t-agot">productos no disponibles</h2>
-        <p class="cuenta"><b id="n-agot">1</b> <span id="e-agot">agotado</span></p>
-      </div>
-      <div id="l-agot"></div>
     </div>
   </section>
 </main>
@@ -156,7 +137,7 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
   <div class="wrap cgrid">
     <div>
       <h2>consultas y pedidos</h2>
-      <p>escríbenos para pedir tus cuerdas o preguntar cuándo vuelve lo agotado.</p>
+      <p>escríbenos para pedir tus cuerdas o resolver cualquier duda.</p>
     </div>
     <ul class="canales">
       <li>
@@ -179,7 +160,7 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
 
 <script>
 {
-  /* Catálogo. Para mover un producto entre secciones, cambia disponible: true / false. */
+  /* Catálogo. Solo se muestran los productos con disponible: true; si uno se queda sin stock, cámbialo a false y desaparece de la página. */
   const productos = [
     { nombre: 'NYXL 08–38', marca: "D'Addario", guitarra: 'eléctrica', calibre: '08–38', material: 'acero niquelado',
       nota: 'calibre muy liviano para eléctrica: bends sin esfuerzo y digitación rápida.', img: 'img/nyxl-08-38.jpg', disponible: true },
@@ -192,19 +173,18 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
   const fila = p => `
-    <article class="prod${p.disponible ? '' : ' agotado'}">
+    <article class="prod">
       <div class="media">
         <div class="disco" aria-hidden="true"></div>
         <div class="funda">
           <img src="${esc(p.img)}" width="800" height="800" decoding="async" alt="Cuerdas ${esc(p.marca)} ${esc(p.nombre)} para guitarra ${esc(p.guitarra)}">
-          ${p.disponible ? '' : '<span class="cinta" aria-hidden="true">agotado</span>'}
         </div>
       </div>
       <div class="info">
-        <span class="estado">${p.disponible ? 'disponible' : 'agotado'}</span>
+        <span class="estado">disponible</span>
         <h3>${esc(p.nombre)}</h3>
         <p>${esc(p.nota)}</p>
-        <a class="mas" href="#contacto">${p.disponible ? 'consultar' : 'preguntar por reposición'} <span aria-hidden="true">→</span></a>
+        <a class="mas" href="#contacto">consultar <span aria-hidden="true">→</span></a>
       </div>
       <dl class="specs">
         <dt>marca</dt><dd>${esc(p.marca)}</dd>
@@ -214,16 +194,11 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
       </dl>
     </article>`;
 
-  const pintar = (lista, sufijo, etiqueta, vacio) => {
-    document.getElementById('l-' + sufijo).innerHTML = lista.length ? lista.map(fila).join('') : `<p class="vacio">${vacio}</p>`;
-    document.getElementById('n-' + sufijo).textContent = lista.length;
-    document.getElementById('e-' + sufijo).textContent = etiqueta(lista.length);
-  };
-
-  pintar(productos.filter(p => p.disponible), 'disp', () => 'en stock',
-    'por ahora no hay productos disponibles. escríbenos y te contamos qué viene.');
-  pintar(productos.filter(p => !p.disponible), 'agot', n => n === 1 ? 'agotado' : 'agotados',
-    'por ahora no hay nada agotado: todo lo de arriba está en stock.');
+  const enStock = productos.filter(p => p.disponible);
+  document.getElementById('l-disp').innerHTML = enStock.length
+    ? enStock.map(fila).join('')
+    : '<p class="vacio">por ahora no hay productos disponibles. escríbenos y te contamos qué viene.</p>';
+  document.getElementById('n-disp').textContent = enStock.length;
 
   document.getElementById('anio').textContent = new Date().getFullYear();
 
