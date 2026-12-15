@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>llave de fa.</title>
-<meta name="claude:search" content="Landing page de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; luego los productos (cuerdas D'Addario para guitarra), hoy todos sin stock: cada uno lleva la foto de un perrito negro sosteniendo un cartel rojo con letras blancas que dice lo sentimos, no hay stock; y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir, y cada producto como una funda con un vinilo asomando. Parecida al sitio de una tienda de música independiente o a la ficha de un disco.">
-<meta name="description" content="llave de fa.: puro tono real. Cuerdas para guitarra eléctrica y acústica.">
+<meta name="claude:search" content="Tienda de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; un cartel negro pegado con cinta que dice pronto llegará stock; un buscador por palabras y carpetas de categorías (accesorios, que se abre en uñetas, cables y capotrastes; y cuerdas); productos en stock como fundas de vinilo: uñeta por unidad, cable para guitarra de 3 m trenzado negro y amarillo, capotraste plateado, cuerdas D'Addario EXL120, Ernie Ball Earthwood Medium Light y Ernie Ball Regular Slinky; al tocar uno se abre su ficha con descripción y botones para escribir por WhatsApp, Instagram, Facebook, Gmail o llamar; un botón verde de WhatsApp flotante y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir. Parecida al sitio de una tienda de música independiente.">
+<meta name="description" content="llave de fa.: puro tono real. Cuerdas y accesorios para guitarra: uñetas, cables y capotrastes.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,19 +13,22 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Instrument+Serif&display=swap">
 <style>
 /* VOICE   ocasión: página de marca íntima y callada; emo indie, pero ordenada como un negocio serio
-   IDEA    un lanzamiento en vinilo: la portada es la carátula, cada producto es una funda con su disco dentro (o sin él: sin stock, la funda queda chica y encima va la foto del perrito con su cartel rojo), el contacto es la contratapa
+   IDEA    un lanzamiento en vinilo: la portada es la carátula, cada producto es una funda con su disco dentro, las categorías son las carpetas de la batea, el contacto es la contratapa
    PICTURE el logo circular de llave de fa en grande sobre su propio negro; cada funda con el vinilo asomando
-   COLOUR  negro #000 de carátula, papel beige #e9e1d2, blanco hueso #f6f2ea, tinta #161412; el rosa y el celeste neón viven solo en el logo (el rosa también en la selección de texto); el rojo #c8102e es solo del aviso sin stock, como el cartel del perrito
+   COLOUR  negro #000 de carátula, papel beige #e9e1d2, blanco hueso #f6f2ea, tinta #161412; el rosa y el celeste neón viven solo en el logo (el rosa también en la selección de texto); el verde #25d366 es solo de WhatsApp
    TYPE    Instrument Serif (títulos) + Courier Prime (texto, como las notas de un disco)
-   LAYOUT  laptop: nav, logo al centro, slogan abajo (frase a la izquierda, línea y botón a la derecha); filas de producto: funda, texto, ficha. móvil: logo, slogan, botón; cada fila se apila */
-:root{color-scheme:light;--negro:#000;--tinta:#161412;--beige:#e9e1d2;--hueso:#f6f2ea;--gris:#5e574e;--linea:rgba(22,20,18,.16);--claro:#efe8db;--tenue:#b9af9e;--rosa:#f5008f;--rojo:#c8102e;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"Courier Prime","Courier New",Courier,monospace;--grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .08 .12 0 0 0 -.02'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+   LAYOUT  laptop: nav, logo al centro, slogan abajo; productos en grilla de 3 fundas; al tocar una se abre su ficha. móvil: grilla de 2 */
+:root{color-scheme:light;--negro:#000;--tinta:#161412;--beige:#e9e1d2;--hueso:#f6f2ea;--gris:#5e574e;--linea:rgba(22,20,18,.16);--claro:#efe8db;--tenue:#b9af9e;--rosa:#f5008f;--wsp:#25d366;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"Courier Prime","Courier New",Courier,monospace;--grano:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .09 0 0 0 0 .08 .12 0 0 0 -.02'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");--vinilo:radial-gradient(circle closest-side,#0d0c0b 0 3%,var(--beige) 3.5% 32%,#26221e 32.5% 34%,#161412 34.5% 40%,transparent 40.5% 95.5%,#0f0e0d 96%),conic-gradient(from 25deg,transparent 0deg,rgba(255,255,255,.13) 28deg,transparent 58deg 180deg,rgba(255,255,255,.07) 212deg,transparent 242deg),repeating-radial-gradient(circle,#161412 0 1.4px,#221f1c 1.4px 2.8px)}
 /* paleta fija de la marca: se ve igual con tema claro u oscuro */
 :root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
+html:has(.ficha[open]){overflow:hidden}
 body{margin:0;background:var(--beige);color:var(--tinta);font:16px/1.6 var(--mono);overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
+button{font:inherit;color:inherit}
+svg.ic{width:1em;height:1em;flex:none}
 ::selection{background:var(--rosa);color:#000}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -43,43 +46,124 @@ a{color:inherit}
 .lema{display:grid;gap:20px clamp(24px,4vw,64px);align-items:end}
 h1{margin:0;font:400 clamp(2.2rem,1.1rem + 4.6vw,4.75rem)/1.02 var(--serif);letter-spacing:-.02em;color:#fff}
 .sub{margin:0 0 20px;max-width:34ch;font-size:17px;line-height:1.55;color:var(--tenue)}
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--claro);color:#000;font:700 15px/1 var(--mono);text-decoration:none;transition:background-color .2s}
 .btn:hover{background:#fff}
+.tel{display:inline-flex;align-items:center;gap:10px;min-height:48px;font-size:15px;color:var(--claro);text-decoration:none}
+.tel .ic{width:22px;height:22px;color:var(--wsp)}
+.tel:hover span{text-decoration:underline;text-underline-offset:5px}
 @media(min-width:900px){.portada{min-height:min(100svh,940px)}.logo{width:clamp(300px,min(92vw,100vh - 360px),640px);width:clamp(300px,min(92vw,100svh - 360px),640px);margin-block:auto}.lema{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}.lema>div{justify-self:end}}
 
-/* productos: cada fila es una funda con su disco */
+/* productos */
 .papel{background-color:var(--beige);background-image:var(--grano)}
-.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 40px;margin-bottom:clamp(24px,3.5vw,40px)}
+.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 40px;margin-bottom:clamp(28px,4vw,44px)}
 h2{margin:0;font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1.05 var(--serif);letter-spacing:-.02em;text-wrap:balance}
 .cuenta{display:flex;align-items:baseline;gap:10px;margin:0;color:var(--gris);font-size:15px;white-space:nowrap}
 .cuenta b{font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1 var(--serif);color:var(--tinta)}
-.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--linea)}
-.prod:last-child{border-bottom:1px solid var(--linea)}
-.media{grid-row:1/3;position:relative;width:100%;max-width:440px;aspect-ratio:1.316}
-.info,.specs{grid-column:2}
-.funda{position:absolute;top:0;bottom:0;left:0;z-index:1;width:76%;background:#fff;box-shadow:0 0 0 1px rgba(22,20,18,.08),0 16px 26px -20px rgba(22,20,18,.6)}
-.funda img{width:100%;height:100%;object-fit:cover}
-.disco{position:absolute;top:3%;left:16.7%;width:71.4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle closest-side,#0d0c0b 0 3%,var(--beige) 3.5% 32%,#26221e 32.5% 34%,#161412 34.5% 40%,transparent 40.5% 95.5%,#0f0e0d 96%),conic-gradient(from 25deg,transparent 0deg,rgba(255,255,255,.13) 28deg,transparent 58deg 180deg,rgba(255,255,255,.07) 212deg,transparent 242deg),repeating-radial-gradient(circle,#161412 0 1.4px,#221f1c 1.4px 2.8px);box-shadow:0 12px 24px -16px rgba(0,0,0,.7);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.prod:hover .disco,.prod:focus-within .disco{transform:translateX(15%) rotate(60deg)}
+
+/* cartel: pronto llegará stock. papel negro pegado con cinta */
+.cartel{position:relative;display:flex;align-items:center;gap:clamp(16px,2.6vw,30px);width:fit-content;max-width:100%;margin:0 0 clamp(36px,5vw,56px) 6px;padding:clamp(20px,2.8vw,28px) clamp(22px,3.2vw,38px);background:var(--tinta);color:var(--claro);box-shadow:0 20px 30px -22px rgba(22,20,18,.8);transform:rotate(-1.2deg)}
+.cartel::before,.cartel::after{content:"";position:absolute;top:-12px;width:clamp(64px,9vw,92px);height:24px;background:rgba(239,232,219,.78);box-shadow:0 1px 2px rgba(22,20,18,.2)}
+.cartel::before{left:14px;transform:rotate(-7deg)}
+.cartel::after{right:14px;transform:rotate(6deg)}
+.cartel .disco{position:static;flex:none;width:clamp(56px,8vw,84px);box-shadow:0 0 0 1px rgba(239,232,219,.18);animation:girar 5s linear infinite}
+.cartel-t{margin:0;font:400 clamp(2rem,1.3rem + 2.4vw,3.25rem)/1 var(--serif);letter-spacing:-.015em;color:#fff}
+.cartel p:not(.cartel-t){margin:8px 0 0;font-size:15px;color:var(--tenue)}
+.cartel a{color:var(--claro);font-weight:700;text-underline-offset:5px}
+@keyframes girar{to{transform:rotate(360deg)}}
+
+/* buscador y carpetas */
+.filtros{display:grid;gap:22px;margin-bottom:clamp(32px,4.5vw,52px)}
+.buscar{position:relative;display:flex;align-items:center;max-width:580px;margin:0}
+.buscar .ic{position:absolute;left:18px;width:20px;height:20px;color:var(--gris);pointer-events:none}
+.buscar input{width:100%;min-height:54px;margin:0;padding:0 54px 0 50px;border:1px solid var(--tinta);border-radius:999px;background:var(--hueso);color:var(--tinta);font:400 16px/1 var(--mono);-webkit-appearance:none;appearance:none}
+.buscar input::placeholder{color:var(--gris);opacity:1}
+.buscar input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.buscar input:focus-visible{outline:2px solid var(--tinta);outline-offset:3px}
+.limpiar{position:absolute;right:7px;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer}
+.limpiar[hidden]{display:none}
+.limpiar:hover{background:var(--claro)}
+.limpiar .ic{position:static;width:18px;height:18px;color:var(--tinta)}
+.carpetas{display:grid}
+.tabs{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px;border-bottom:2px solid var(--tinta)}
+.tab{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 clamp(14px,2vw,22px);border:1px solid var(--linea);border-bottom:0;border-radius:12px 12px 0 0;background:var(--claro);font:700 15px/1 var(--mono);cursor:pointer;transition:background-color .2s,color .2s}
+.tab:hover{background:var(--hueso)}
+.tab small{font-size:13px;font-weight:400;color:var(--gris)}
+.tab .ic{width:18px;height:18px}
+.tab .flecha{width:14px;height:14px;transition:transform .25s}
+.tab[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--claro)}
+.tab[aria-pressed=true] small{color:var(--tenue)}
+.tab[aria-expanded=true] .flecha{transform:rotate(180deg)}
+@media(max-width:480px){.tabs{gap:4px}.tab{gap:6px;padding:0 10px;font-size:14px}.tab small{font-size:12px}.tab .ic{width:16px;height:16px}.tab .flecha{width:12px;height:12px}}
+.subs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px clamp(12px,2vw,18px) 16px;background:var(--tinta);color:var(--claro);border-radius:0 0 14px 14px}
+.subs[hidden]{display:none}
+.subs-t{display:inline-flex;align-items:center;gap:8px;margin-right:6px;font-size:14px;color:var(--tenue)}
+.subs-t .ic{width:16px;height:16px}
+.sub-b{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;border:1px solid rgba(239,232,219,.4);border-radius:999px;background:none;font:700 14px/1 var(--mono);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.sub-b small{font-size:12px;font-weight:400;color:var(--tenue)}
+.sub-b:hover{border-color:var(--claro)}
+.sub-b[aria-pressed=true]{background:var(--claro);border-color:var(--claro);color:#000}
+.sub-b[aria-pressed=true] small{color:var(--gris)}
+
+/* grilla: cada producto es una funda con su disco */
+.grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px) clamp(16px,3vw,44px);margin:0;padding:0;list-style:none}
+.grilla[hidden],.item[hidden]{display:none}
+.abrir{display:flex;flex-direction:column;align-items:flex-start;gap:5px;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.media{position:relative;display:block;width:100%;aspect-ratio:1.316}
+.abrir .media{margin-bottom:12px}
+.funda{position:absolute;top:0;bottom:0;left:0;z-index:1;display:block;width:76%;padding:10%;background:#fff;box-shadow:0 0 0 1px rgba(22,20,18,.08),0 16px 26px -20px rgba(22,20,18,.6)}
+.funda img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(22,20,18,.22))}
+.disco{position:absolute;top:3%;left:16.7%;display:block;width:71.4%;aspect-ratio:1;border-radius:50%;background:var(--vinilo);box-shadow:0 12px 24px -16px rgba(0,0,0,.7);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.abrir:hover .disco,.abrir:focus-visible .disco{transform:translateX(15%) rotate(60deg)}
+.ruta{font-size:13px;line-height:1.4;color:var(--gris)}
+.nombre{font:400 clamp(1.4rem,1.1rem + 1.1vw,2.1rem)/1.05 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+.breve{font-size:14px;line-height:1.45;color:var(--gris)}
+.ver{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:14px;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.abrir:hover .ver{text-decoration-thickness:2px}
+.vacio{margin:0;padding:28px 0;border-block:1px solid var(--linea);color:var(--gris)}
+.vacio[hidden]{display:none}
+.vacio button{margin:12px 12px 0 0;min-height:44px;padding:0 18px;border:1px solid var(--tinta);border-radius:999px;background:none;font-weight:700;cursor:pointer}
+.vacio button:hover{background:var(--tinta);color:var(--claro)}
+.vacio a{font-weight:700;text-underline-offset:5px}
+@media(min-width:760px){.grilla{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ficha: se abre al tocar un producto */
+.ficha{width:min(980px,100% - 24px);max-width:none;max-height:min(92svh,900px);margin:auto;padding:0;border:0;background:var(--hueso);background-image:var(--grano);color:var(--tinta);box-shadow:0 30px 70px -24px rgba(0,0,0,.75);overflow:auto;overscroll-behavior:contain}
+.ficha::backdrop{background:rgba(0,0,0,.74)}
+.ficha-top{position:sticky;top:0;z-index:5;display:flex;justify-content:flex-end;height:0}
+.cerrar{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:12px 12px 0 0;padding:0 16px;border:1px solid var(--tinta);border-radius:999px;background:var(--hueso);font:700 14px/1 var(--mono);cursor:pointer}
+.cerrar:hover{background:var(--tinta);color:var(--claro)}
+.cerrar .ic{width:14px;height:14px}
+.ficha-in{display:grid;gap:28px clamp(28px,4vw,56px);padding:clamp(72px,8vw,84px) clamp(20px,4vw,48px) clamp(24px,4vw,48px)}
+.ficha .media{max-width:380px}
+.ficha[open] .disco{animation:sacar 1s .2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sacar{from{transform:none}to{transform:translateX(15%) rotate(60deg)}}
 .estado{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 6px;border-radius:999px;background:var(--tinta);color:var(--beige);font:700 13px/1 var(--mono)}
-.estado::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif);letter-spacing:-.01em}
-.info p{margin:0 0 6px;max-width:36ch}
-.mas{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
-.mas:hover{text-decoration-thickness:2px}
-.specs{display:grid;grid-template-columns:max-content minmax(0,1fr);margin:0;font-size:15px}
+.estado::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--wsp)}
+.f-ruta{margin:0 0 12px}
+h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+.f-desc{margin:0 0 20px;max-width:46ch}
+.specs{display:grid;grid-template-columns:max-content minmax(0,1fr);margin:0 0 28px;font-size:15px}
 .specs dt,.specs dd{margin:0;padding:9px 0;border-bottom:1px dashed var(--linea)}
 .specs dt{padding-right:20px;color:var(--gris)}
 .specs dt:first-of-type,.specs dt:first-of-type+dd{border-top:1px dashed var(--linea)}
-.vacio{margin:0;padding:28px 0;border-block:1px solid var(--linea);color:var(--gris)}
-/* sin stock: no hay disco; la foto del perrito con su cartel va delante y la funda queda chica arriba a la derecha */
-.foto{position:absolute;left:0;bottom:0;z-index:1;width:92%;margin:0;padding:6px;background:#fff;box-shadow:0 0 0 1px rgba(22,20,18,.08),0 18px 28px -18px rgba(22,20,18,.65);transform:rotate(-1deg)}
-.foto img{width:100%}
-.agotado .funda{top:0;bottom:auto;left:auto;right:0;z-index:2;width:30%;aspect-ratio:1;filter:grayscale(1);transform:rotate(5deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.agotado:hover .funda,.agotado:focus-within .funda{transform:rotate(0deg) translateY(-6px)}
-.estado.no{background:var(--rojo);color:#fff}
-@media(min-width:1000px){.prod{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,.9fr)}.media{grid-row:auto}.info,.specs{grid-column:auto}}
-@media(max-width:600px){.prod{grid-template-columns:minmax(0,1fr)}.media{grid-row:auto;max-width:400px}.info,.specs{grid-column:auto}}
+.contactar-t{margin:0 0 12px;font:400 clamp(1.5rem,1.2rem + 1vw,1.9rem)/1.1 var(--serif)}
+.vias{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.via{display:flex;align-items:center;gap:14px;min-height:58px;padding:8px 16px 8px 10px;border:1px solid var(--linea);border-radius:14px;background:rgba(255,255,255,.55);text-decoration:none;transition:border-color .2s,background-color .2s}
+.via:hover{border-color:var(--tinta);background:#fff}
+.via .circ{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:var(--tinta);color:var(--claro)}
+.via .circ .ic{width:19px;height:19px}
+.via span:not(.circ){display:grid;line-height:1.25}
+.via b{font-size:15px}
+.via small{font-size:13px;color:var(--gris);overflow-wrap:break-word}
+.via.principal{border-color:var(--tinta);background:var(--tinta);color:var(--claro)}
+.via.principal small{color:var(--tenue)}
+.via.principal .circ{background:var(--wsp);color:#fff}
+.via.principal .circ .ic{width:22px;height:22px}
+.via.principal:hover{background:#000}
+@media(min-width:520px){.vias{grid-template-columns:repeat(2,minmax(0,1fr))}.vias li:first-child{grid-column:1/-1}}
+@media(min-width:820px){.ficha-in{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:start}.ficha .media{position:sticky;top:84px}}
+@media(max-width:819px){.ficha .media{margin-inline:auto;width:86%}}
 
 /* contratapa: contacto y pie */
 .contacto{background:var(--negro);color:var(--claro);color-scheme:dark}
@@ -94,7 +178,7 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
 .canales i{flex:none;display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(239,232,219,.4);border-radius:50%;font-style:normal;color:var(--claro);transition:background-color .2s,color .2s}
 .canales a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .canales a:hover i,.canales a:focus-visible i{background:var(--claro);color:#000}
-.copiar{position:relative;min-height:32px;padding:0 14px;border:1px solid rgba(239,232,219,.4);border-radius:999px;background:none;color:var(--claro);font:700 13px/1 var(--mono);cursor:pointer;transition:background-color .2s,color .2s}
+.copiar,.canales a.copiar{position:relative;display:inline-flex;align-items:center;grid-column:auto;min-height:32px;padding:0 14px;border:1px solid rgba(239,232,219,.4);border-radius:999px;background:none;color:var(--claro);font:700 13px/1 var(--mono);text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s}
 .copiar::before{content:"";position:absolute;inset:-6px -4px}
 .copiar:hover{background:var(--claro);color:#000}
 .pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;margin-top:clamp(48px,7vw,96px);padding-top:16px;border-top:1px solid rgba(239,232,219,.22);font-size:14px;color:var(--tenue)}
@@ -102,10 +186,30 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
 .pie a:not(.marca):hover{color:var(--claro);text-decoration:underline;text-underline-offset:5px}
 @media(min-width:900px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
 @media(max-width:600px){.nav li a{font-size:14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disco,.btn,.copiar,.canales i,.agotado .funda{transition:none}.prod:hover .disco,.prod:focus-within .disco{transform:none}.agotado:hover .funda,.agotado:focus-within .funda{transform:rotate(5deg)}}
+
+/* botón flotante de WhatsApp */
+.wsp{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:10px;height:60px;padding:0 10px;border-radius:999px;background:var(--wsp);color:#fff;font:700 15px/1 var(--mono);text-decoration:none;box-shadow:0 0 0 3px rgba(0,0,0,.12),0 14px 26px -10px rgba(0,0,0,.55);transition:transform .2s,box-shadow .2s}
+.wsp .ic{width:40px;height:40px;padding:2px}
+.wsp span{display:none;padding-right:12px;color:#06331a}
+.wsp:hover{transform:translateY(-2px);box-shadow:0 0 0 3px rgba(0,0,0,.16),0 18px 30px -10px rgba(0,0,0,.6)}
+.wsp:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+@media(min-width:700px){.wsp span{display:inline}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disco,.btn,.copiar,.canales i,.tab,.sub-b,.wsp{transition:none}.abrir:hover .disco,.abrir:focus-visible .disco{transform:none}.cartel .disco,.ficha[open] .disco{animation:none}.ficha[open] .disco{transform:translateX(15%) rotate(60deg)}}
 </style>
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/></g><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3.1h-3V8.4c0-.9.3-1.5 1.5-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3.1h2.6V21z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.8 6.6 8.2 6.6 8.2-6.6"/></g></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+  <symbol id="i-lupa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="i-carpeta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.3l2 2.2h8.7A1.5 1.5 0 0 1 21 8.7v9.8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 9 7 7 7-7"/></symbol>
+</svg>
 
 <header class="portada" id="inicio">
   <nav class="nav wrap" aria-label="principal">
@@ -122,7 +226,10 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
     <h1><span class="sr">llave de fa. </span>puro tono real.</h1>
     <div>
       <p class="sub">donde nace el dolor, nace la música. llave de fa te acompaña en tus momentos más íntimos.</p>
-      <a class="btn" href="#productos">ver productos <span aria-hidden="true">↓</span></a>
+      <div class="acciones">
+        <a class="btn" href="#productos">ver productos <span aria-hidden="true">↓</span></a>
+        <a class="tel" data-wsp href="https://wa.me/56940589361" target="_blank" rel="noopener" aria-label="escríbenos por whatsapp al +56 9 4058 9361, se abre en una pestaña nueva"><svg class="ic" aria-hidden="true"><use href="#i-wsp"/></svg><span>+56 9 4058 9361</span></a>
+      </div>
     </div>
   </div>
 </header>
@@ -132,9 +239,43 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
     <div class="wrap">
       <div class="cab">
         <h2 id="t-prod">productos</h2>
-        <p class="cuenta"><b id="n-disp">0</b> <span id="n-total">de 3 en stock</span></p>
+        <p class="cuenta" aria-live="polite"><b id="n-disp">0</b> <span id="n-total">en stock</span></p>
       </div>
-      <div id="l-disp"></div>
+
+      <aside class="cartel" aria-label="aviso">
+        <span class="disco" aria-hidden="true"></span>
+        <div>
+          <p class="cartel-t">pronto llegará stock.</p>
+          <p>vienen más cuerdas y accesorios en camino. ¿buscas algo? <a data-wsp href="https://wa.me/56940589361" target="_blank" rel="noopener">pregúntanos</a>.</p>
+        </div>
+      </aside>
+
+      <div class="filtros">
+        <form class="buscar" role="search" id="f-buscar">
+          <label class="sr" for="q">buscar productos por palabra</label>
+          <svg class="ic" aria-hidden="true"><use href="#i-lupa"/></svg>
+          <input id="q" type="search" placeholder="busca: cable, uñeta…" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+          <button class="limpiar" type="button" id="limpiar" hidden aria-label="borrar búsqueda"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </form>
+
+        <div class="carpetas">
+          <div class="tabs" role="group" aria-label="categorías">
+            <button class="tab" type="button" data-cat="todo" aria-pressed="true">todo <small data-n="todo"></small></button>
+            <button class="tab" type="button" data-cat="accesorios" aria-pressed="false" aria-expanded="false" aria-controls="subs"><svg class="ic" aria-hidden="true"><use href="#i-carpeta"/></svg>accesorios <small data-n="accesorios"></small><svg class="ic flecha" aria-hidden="true"><use href="#i-flecha"/></svg></button>
+            <button class="tab" type="button" data-cat="cuerdas" aria-pressed="false">cuerdas <small data-n="cuerdas"></small></button>
+          </div>
+          <div class="subs" id="subs" role="group" aria-label="subcarpetas de accesorios" hidden>
+            <span class="subs-t" aria-hidden="true"><svg class="ic"><use href="#i-carpeta"/></svg>accesorios /</span>
+            <button class="sub-b" type="button" data-sub="" aria-pressed="true">todos</button>
+            <button class="sub-b" type="button" data-sub="uñetas" aria-pressed="false">uñetas <small data-n="uñetas"></small></button>
+            <button class="sub-b" type="button" data-sub="cables" aria-pressed="false">cables <small data-n="cables"></small></button>
+            <button class="sub-b" type="button" data-sub="capotrastes" aria-pressed="false">capotrastes <small data-n="capotrastes"></small></button>
+          </div>
+        </div>
+      </div>
+
+      <ul class="grilla" id="grilla"></ul>
+      <div class="vacio" id="vacio" hidden></div>
     </div>
   </section>
 </main>
@@ -143,17 +284,26 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
   <div class="wrap cgrid">
     <div>
       <h2>consultas y pedidos</h2>
-      <p>escríbenos para pedir tus cuerdas o resolver cualquier duda.</p>
+      <p>escríbenos para pedir tus cuerdas y accesorios o resolver cualquier duda. estamos en whatsapp, instagram, facebook y correo.</p>
     </div>
     <ul class="canales">
+      <li>
+        <span class="et">whatsapp y teléfono</span>
+        <a class="copiar" href="tel:+56940589361">llamar<span class="sr"> al +56 9 4058 9361</span></a>
+        <a data-wsp href="https://wa.me/56940589361" target="_blank" rel="noopener" aria-label="whatsapp +56 9 4058 9361, se abre en una pestaña nueva"><b>+56 9 4058 9361</b><i aria-hidden="true">↗</i></a>
+      </li>
       <li>
         <span class="et">instagram</span>
         <a href="https://www.instagram.com/llavedefacl/" target="_blank" rel="noopener" aria-label="instagram @llavedefacl, se abre en una pestaña nueva"><b>@llavedefacl</b><i aria-hidden="true">↗</i></a>
       </li>
       <li>
+        <span class="et">facebook</span>
+        <a href="https://www.facebook.com/profile.php?id=61597365270679&amp;locale=es_LA" target="_blank" rel="noopener" aria-label="facebook llave de fa., se abre en una pestaña nueva"><b>llave de fa.</b><i aria-hidden="true">↗</i></a>
+      </li>
+      <li>
         <span class="et">correo</span>
         <button class="copiar" type="button" data-copiar="llavedefacl@gmail.com" aria-live="polite">copiar<span class="sr"> correo</span></button>
-        <a href="mailto:llavedefacl@gmail.com" aria-label="escribir un correo a llavedefacl@gmail.com"><b>llavedefacl@gmail.com</b><i aria-hidden="true">↗</i></a>
+        <a data-correo href="mailto:llavedefacl@gmail.com" aria-label="escribir un correo a llavedefacl@gmail.com"><b>llavedefacl@gmail.com</b><i aria-hidden="true">↗</i></a>
       </li>
     </ul>
   </div>
@@ -164,54 +314,245 @@ h3{margin:14px 0 8px;font:400 clamp(1.9rem,1.5rem + 1vw,2.4rem)/1.05 var(--serif
   </div>
 </footer>
 
+<a class="wsp" data-wsp href="https://wa.me/56940589361" target="_blank" rel="noopener" aria-label="escríbenos por whatsapp al +56 9 4058 9361, se abre en una pestaña nueva"><svg class="ic" aria-hidden="true"><use href="#i-wsp"/></svg><span>+56 9 4058 9361</span></a>
+
+<dialog class="ficha" id="ficha" aria-labelledby="f-nombre">
+  <div class="ficha-top"><button class="cerrar" type="button" id="cerrar">cerrar <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="ficha-in">
+    <div class="media">
+      <span class="disco" aria-hidden="true"></span>
+      <span class="funda"><img id="f-img" src="data:," alt=""></span>
+    </div>
+    <div>
+      <p class="ruta f-ruta" id="f-ruta"></p>
+      <span class="estado">disponible</span>
+      <h3 id="f-nombre"></h3>
+      <p class="f-desc" id="f-desc"></p>
+      <dl class="specs" id="f-specs"></dl>
+      <p class="contactar-t">¿lo quieres? escríbenos</p>
+      <ul class="vias">
+        <li><a class="via principal" id="v-wsp" href="https://wa.me/56940589361" target="_blank" rel="noopener"><span class="circ"><svg class="ic" aria-hidden="true"><use href="#i-wsp"/></svg></span><span><b>whatsapp</b><small>+56 9 4058 9361</small></span></a></li>
+        <li><a class="via" href="https://www.instagram.com/llavedefacl/" target="_blank" rel="noopener"><span class="circ"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><span><b>instagram</b><small>@llavedefacl</small></span></a></li>
+        <li><a class="via" href="https://www.facebook.com/profile.php?id=61597365270679&amp;locale=es_LA" target="_blank" rel="noopener"><span class="circ"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg></span><span><b>facebook</b><small>llave de fa.</small></span></a></li>
+        <li><a class="via" id="v-mail" href="mailto:llavedefacl@gmail.com"><span class="circ"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span><span><b>gmail</b><small>llavedefacl<wbr>@gmail.com</small></span></a></li>
+        <li><a class="via" href="tel:+56940589361"><span class="circ"><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg></span><span><b>llamar</b><small>+56 9 4058 9361</small></span></a></li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
 <script>
 {
-  /* Catálogo. disponible: true se muestra normal, con su disco.
-     disponible: false se muestra con la foto del perrito y su cartel rojo "lo sentimos, no hay stock".
-     Cuando vuelva el stock de uno, cámbialo a true. */
+  const WSP = '56940589361';
+  const CORREO = 'llavedefacl@gmail.com';
+
+  /* Catálogo.
+     stock: true  -> se muestra en la página.
+     stock: false -> no se muestra (queda guardado para cuando vuelva; cámbialo a true y aparece).
+     cat: 'accesorios' o 'cuerdas'. sub (solo accesorios): 'uñetas', 'cables' o 'capotrastes'.
+     claves: palabras extra para el buscador (sinónimos, cómo lo buscaría alguien). */
   const productos = [
-    { nombre: 'NYXL 08–38', marca: "D'Addario", guitarra: 'eléctrica', calibre: '08–38', material: 'acero niquelado',
-      nota: 'calibre muy liviano para eléctrica: bends sin esfuerzo y digitación rápida.', img: 'img/nyxl-08-38.jpg', disponible: false },
-    { nombre: 'EZ910 85/15', marca: "D'Addario", guitarra: 'acústica', calibre: '11–52 (light)', material: 'bronce 85/15',
-      nota: 'sonido lleno y brillante para acústica. hechas en EE. UU.', img: 'img/ez910-85-15-11-52.jpg', disponible: false },
-    { nombre: 'XT 80/20', marca: "D'Addario", guitarra: 'acústica', calibre: '11–52', material: 'bronce 80/20 con recubrimiento',
-      nota: 'recubiertas para durar más sin perder el tacto natural.', img: 'img/xt-80-20-11-52.jpg', disponible: false }
+    { id: 'uneta', stock: true, cat: 'accesorios', sub: 'uñetas',
+      nombre: 'uñeta', img: 'img/uneta-unidad.png', w: 400, h: 480,
+      alt: 'Una uñeta naranja con un diseño claro estampado',
+      breve: 'colores y diseños variados · por unidad',
+      desc: 'uñeta para guitarra de forma estándar, cómoda para rasguear y para puntear. se vende por unidad, no en pack. hay varios colores y diseños: pregúntanos cuáles quedan y elige la tuya.',
+      specs: [['tipo', 'uñeta (púa) para guitarra'], ['forma', 'estándar'], ['colores', 'variados'], ['venta', 'por unidad']],
+      claves: 'uñeta uñetas púa pua puas plumilla pick plectro accesorio' },
+
+    { id: 'cable-3m', stock: true, cat: 'accesorios', sub: 'cables',
+      nombre: 'cable para guitarra 3 m', img: 'img/cable-guitarra-3m.jpg', w: 432, h: 460,
+      alt: 'Cable para guitarra con funda trenzada negra y amarilla, enrollado, con un plug recto y uno en L',
+      breve: 'trenzado negro y amarillo · plug recto y en L',
+      desc: 'cable de instrumento de 3 metros con funda de tela trenzada negra y amarilla. trae un plug recto y otro en L (90°), los dos de 6,3 mm: el de L queda cómodo pegado a la guitarra o al pedal. sirve para guitarra eléctrica, electroacústica o bajo, al amplificador o a la pedalera.',
+      specs: [['tipo', 'cable de instrumento'], ['largo', '3 m (300 cm)'], ['plugs', '6,3 mm (1/4"), uno recto y uno en L'], ['funda', 'tela trenzada negra y amarilla'], ['venta', 'por unidad']],
+      claves: 'cable cables plug jack 6.3 1/4 amplificador amp pedal pedalera tweed trenzado 3 metros instrumento bajo accesorio' },
+
+    { id: 'capotraste', stock: true, cat: 'accesorios', sub: 'capotrastes',
+      nombre: 'capotraste plateado', img: 'img/capotraste-plateado.jpg', w: 256, h: 296,
+      alt: 'Capotraste metálico plateado de pinza con resorte',
+      breve: 'metálico, de pinza con resorte · por unidad',
+      desc: 'capotraste metálico plateado, de pinza con resorte. se pone y se cambia de traste con una sola mano, así puedes tocar en otro tono sin cambiar las posiciones de los acordes. para guitarra acústica y eléctrica. se vende solo el capotraste, por unidad.',
+      specs: [['tipo', 'capotraste de pinza (gatillo)'], ['material', 'metal plateado'], ['guitarra', 'acústica y eléctrica'], ['venta', 'por unidad']],
+      claves: 'capotraste capotrastes capo cejilla cejuela traste tono accesorio' },
+
+    { id: 'exl120', stock: true, cat: 'cuerdas', marca: "D'Addario",
+      nombre: 'EXL120 09–42', img: 'img/daddario-exl120-09-42.jpg', w: 268, h: 316,
+      alt: "Un paquete de cuerdas D'Addario EXL120 con el logo XL morado",
+      breve: 'eléctrica · super light 09–42',
+      desc: 'cuerdas para guitarra eléctrica de níquel enrollado (nickel wound), calibre super light 09–42. tensión suave y sonido brillante: los bends salen sin esfuerzo y son muy cómodas para empezar. hechas en EE. UU.',
+      specs: [['marca', "D'Addario"], ['guitarra', 'eléctrica'], ['calibre', '09–42 (super light)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      claves: 'cuerda cuerdas electrica daddario exl exl120 xl nickel niquel super light 9 09 42' },
+
+    { id: 'earthwood-ml', stock: true, cat: 'cuerdas', marca: 'Ernie Ball',
+      nombre: 'Earthwood Medium Light', img: 'img/ernie-ball-earthwood-medium-light.jpg', w: 252, h: 352,
+      alt: 'Un paquete de cuerdas Ernie Ball Earthwood Medium Light, dorado y café',
+      breve: 'acústica · bronce 80/20 · 12–54',
+      desc: 'cuerdas para guitarra acústica de bronce 80/20, calibre medium light 12–54. sonido brillante y con cuerpo; un poco más gruesas que las light, para un rasgueo más lleno.',
+      specs: [['marca', 'Ernie Ball'], ['guitarra', 'acústica'], ['calibre', '12–54 (medium light)'], ['material', 'bronce 80/20'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      claves: 'cuerda cuerdas acustica ernie ball earthwood bronce 80/20 medium light 12 54' },
+
+    { id: 'regular-slinky', stock: true, cat: 'cuerdas', marca: 'Ernie Ball',
+      nombre: 'Regular Slinky 10–46', img: 'img/ernie-ball-regular-slinky-10-46.jpg', w: 260, h: 336,
+      alt: 'Un paquete verde de cuerdas Ernie Ball Regular Slinky 10–46',
+      breve: 'eléctrica · regular 10–46',
+      desc: 'cuerdas para guitarra eléctrica de níquel enrollado, calibre regular 10–46: un clásico de Ernie Ball. buen equilibrio entre tensión y comodidad, sirven para casi cualquier estilo, del rock al blues.',
+      specs: [['marca', 'Ernie Ball'], ['guitarra', 'eléctrica'], ['calibre', '10–46 (regular)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      claves: 'cuerda cuerdas electrica ernie ball slinky regular nickel niquel 10 46' },
+
+    /* sin stock: no se muestran. cuando lleguen, cambia stock a true */
+    { id: 'nyxl', stock: false, cat: 'cuerdas', marca: "D'Addario",
+      nombre: 'NYXL 08–38', img: 'img/nyxl-08-38.jpg', w: 800, h: 800,
+      alt: "Cuerdas D'Addario NYXL 08–38", breve: 'eléctrica · 08–38',
+      desc: 'calibre muy liviano para eléctrica: bends sin esfuerzo y digitación rápida.',
+      specs: [['marca', "D'Addario"], ['guitarra', 'eléctrica'], ['calibre', '08–38'], ['material', 'acero niquelado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      claves: 'cuerda cuerdas electrica daddario nyxl 08 38' },
+    { id: 'ez910', stock: false, cat: 'cuerdas', marca: "D'Addario",
+      nombre: 'EZ910 85/15', img: 'img/ez910-85-15-11-52.jpg', w: 800, h: 800,
+      alt: "Cuerdas D'Addario EZ910 85/15", breve: 'acústica · 11–52',
+      desc: 'sonido lleno y brillante para acústica. hechas en EE. UU.',
+      specs: [['marca', "D'Addario"], ['guitarra', 'acústica'], ['calibre', '11–52 (light)'], ['material', 'bronce 85/15'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      claves: 'cuerda cuerdas acustica daddario ez910 bronce 11 52' },
+    { id: 'xt', stock: false, cat: 'cuerdas', marca: "D'Addario",
+      nombre: 'XT 80/20', img: 'img/xt-80-20-11-52.jpg', w: 800, h: 800,
+      alt: "Cuerdas D'Addario XT 80/20", breve: 'acústica · 11–52',
+      desc: 'recubiertas para durar más sin perder el tacto natural.',
+      specs: [['marca', "D'Addario"], ['guitarra', 'acústica'], ['calibre', '11–52'], ['material', 'bronce 80/20 con recubrimiento'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      claves: 'cuerda cuerdas acustica daddario xt bronce recubiertas 11 52' }
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  /* para buscar: sin mayúsculas, sin tildes (uñeta = uneta), sin apóstrofos (daddario = d'addario) */
+  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  /* cada palabra buscada basta con que aparezca dentro de otra: "cab" encuentra cable; "cables" busca "cable" */
+  const palabras = q => norm(q).split(' ').filter(Boolean).map(t => t.length > 3 && t.endsWith('s') ? t.slice(0, -1) : t);
 
-  const perrito = '<figure class="foto"><img src="img/perrito-sin-stock.jpg" width="928" height="730" decoding="async" loading="lazy" alt="Nuestro perrito negro, recostado, sostiene un cartel rojo con letras blancas: lo sentimos, no hay stock"></figure>';
+  const enStock = productos.filter(p => p.stock);
+  for (const p of enStock) {
+    p.texto = norm([p.nombre, p.marca, p.cat, p.sub, p.breve, p.claves, ...p.specs.map(s => s[1])].filter(Boolean).join(' '));
+  }
+  const ruta = p => [p.cat, p.sub].filter(Boolean).join(' / ') + (p.marca ? ' · ' + p.marca : '');
+  const titulo = p => (p.marca ? p.marca + ' ' : '') + p.nombre;
 
-  const fila = p => `
-    <article class="prod${p.disponible ? '' : ' agotado'}">
-      <div class="media">
-        ${p.disponible ? '<div class="disco" aria-hidden="true"></div>' : perrito}
-        <div class="funda">
-          <img src="${esc(p.img)}" width="800" height="800" decoding="async" alt="Cuerdas ${esc(p.marca)} ${esc(p.nombre)} para guitarra ${esc(p.guitarra)}">
-        </div>
-      </div>
-      <div class="info">
-        <span class="estado${p.disponible ? '' : ' no'}">${p.disponible ? 'disponible' : 'sin stock'}</span>
-        <h3>${esc(p.nombre)}</h3>
-        <p>${esc(p.nota)}</p>
-        <a class="mas" href="#contacto">consultar <span aria-hidden="true">→</span></a>
-      </div>
-      <dl class="specs">
-        <dt>marca</dt><dd>${esc(p.marca)}</dd>
-        <dt>guitarra</dt><dd>${esc(p.guitarra)}</dd>
-        <dt>calibre</dt><dd>${esc(p.calibre)}</dd>
-        <dt>material</dt><dd>${esc(p.material)}</dd>
-      </dl>
-    </article>`;
+  /* enlaces de contacto con el producto ya escrito en el mensaje */
+  const escritorio = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const linkWsp = texto => `https://wa.me/${WSP}?text=${encodeURIComponent(texto)}`;
+  const linkCorreo = (asunto, cuerpo) => escritorio
+    ? `https://mail.google.com/mail/?view=cm&fs=1&to=${CORREO}&su=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`
+    : `mailto:${CORREO}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
 
-  /* primero los que hay, después los agotados */
-  const lista = [...productos].sort((a, b) => b.disponible - a.disponible);
-  document.getElementById('l-disp').innerHTML = lista.length
-    ? lista.map(fila).join('')
-    : '<p class="vacio">por ahora no hay productos. escríbenos y te contamos qué viene.</p>';
-  document.getElementById('n-disp').textContent = productos.filter(p => p.disponible).length;
-  document.getElementById('n-total').textContent = `de ${productos.length} en stock`;
+  for (const a of document.querySelectorAll('[data-wsp]')) a.href = linkWsp('Hola! Vengo de la página de llave de fa.');
+  for (const a of document.querySelectorAll('[data-correo]')) {
+    a.href = linkCorreo('Consulta desde la página', 'Hola! ');
+    if (escritorio) { a.target = '_blank'; a.rel = 'noopener'; }
+  }
 
+  /* grilla */
+  const grilla = document.getElementById('grilla');
+  grilla.innerHTML = enStock.map(p => `
+    <li class="item" data-id="${esc(p.id)}">
+      <button class="abrir" type="button" data-id="${esc(p.id)}" aria-haspopup="dialog">
+        <span class="media" aria-hidden="true">
+          <span class="disco"></span>
+          <span class="funda"><img src="${esc(p.img)}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy" alt=""></span>
+        </span>
+        <span class="ruta">${esc(ruta(p))}</span>
+        <span class="nombre">${esc(p.nombre)}</span>
+        <span class="breve">${esc(p.breve)}</span>
+        <span class="ver">ver detalle <span aria-hidden="true">→</span></span>
+      </button>
+    </li>`).join('');
+  const items = [...grilla.children];
+
+  for (const n of document.querySelectorAll('[data-n]')) {
+    const k = n.dataset.n;
+    n.textContent = enStock.filter(p => k === 'todo' || p.cat === k || p.sub === k).length;
+  }
+
+  /* filtros: carpeta + palabras */
+  const estado = { cat: 'todo', sub: '', q: '' };
+  const q = document.getElementById('q');
+  const limpiar = document.getElementById('limpiar');
+  const subs = document.getElementById('subs');
+  const vacio = document.getElementById('vacio');
+  const tabs = [...document.querySelectorAll('.tab')];
+  const subBtns = [...document.querySelectorAll('.sub-b')];
+  const tabAcc = tabs.find(t => t.dataset.cat === 'accesorios');
+
+  const enCarpeta = p => estado.cat === 'todo' || (p.cat === estado.cat && (!estado.sub || p.sub === estado.sub));
+  const coincide = (p, ts) => ts.every(t => p.texto.includes(t));
+
+  function filtrar() {
+    const ts = palabras(estado.q);
+    let n = 0;
+    for (const li of items) {
+      const p = enStock.find(x => x.id === li.dataset.id);
+      const ver = enCarpeta(p) && coincide(p, ts);
+      li.hidden = !ver;
+      if (ver) n++;
+    }
+    for (const t of tabs) t.setAttribute('aria-pressed', String(t.dataset.cat === estado.cat));
+    const abierta = estado.cat === 'accesorios';
+    subs.hidden = !abierta;
+    tabAcc.setAttribute('aria-expanded', String(abierta));
+    for (const b of subBtns) b.setAttribute('aria-pressed', String(b.dataset.sub === estado.sub));
+    limpiar.hidden = !estado.q;
+
+    document.getElementById('n-disp').textContent = n;
+    document.getElementById('n-total').textContent = n === enStock.length ? 'en stock' : `de ${enStock.length} en stock`;
+
+    grilla.hidden = n === 0;
+    vacio.hidden = n > 0;
+    if (n === 0) {
+      const enTodo = enStock.filter(p => coincide(p, ts)).length;
+      const lugar = estado.sub || (estado.cat !== 'todo' ? estado.cat : '');
+      vacio.innerHTML = (estado.q
+          ? `no encontramos nada con «${esc(estado.q)}»${lugar ? ` en ${esc(lugar)}` : ''}.`
+          : `por ahora no hay productos en ${esc(lugar)}. pronto llegará stock.`)
+        + `<br>`
+        + (estado.q && lugar && enTodo ? `<button type="button" data-accion="todo">ver ${enTodo} en todas las carpetas</button>` : '')
+        + (estado.q ? `<button type="button" data-accion="borrar">borrar búsqueda</button>` : '')
+        + ` <a data-wsp href="${esc(linkWsp('Hola! Estoy buscando: ' + (estado.q || lugar)))}" target="_blank" rel="noopener">o pregúntanos por whatsapp</a>`;
+    }
+  }
+
+  for (const t of tabs) t.addEventListener('click', () => { estado.cat = t.dataset.cat; estado.sub = ''; filtrar(); });
+  for (const b of subBtns) b.addEventListener('click', () => { estado.sub = b.dataset.sub; filtrar(); });
+  q.addEventListener('input', () => { estado.q = q.value.trim(); filtrar(); });
+  limpiar.addEventListener('click', () => { q.value = ''; estado.q = ''; filtrar(); q.focus(); });
+  document.getElementById('f-buscar').addEventListener('submit', e => { e.preventDefault(); q.blur(); });
+  vacio.addEventListener('click', e => {
+    const accion = e.target.closest('[data-accion]')?.dataset.accion;
+    if (accion === 'todo') { estado.cat = 'todo'; estado.sub = ''; filtrar(); }
+    if (accion === 'borrar') { q.value = ''; estado.q = ''; filtrar(); q.focus(); }
+  });
+
+  /* ficha del producto */
+  const ficha = document.getElementById('ficha');
+  function abrir(p) {
+    const img = document.getElementById('f-img');
+    img.src = p.img; img.width = p.w; img.height = p.h; img.alt = p.alt;
+    document.getElementById('f-ruta').textContent = ruta(p);
+    document.getElementById('f-nombre').textContent = titulo(p);
+    document.getElementById('f-desc').textContent = p.desc;
+    document.getElementById('f-specs').innerHTML = p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+    const mensaje = `Hola! Vi en la página: ${titulo(p)}. ¿Está disponible?`;
+    document.getElementById('v-wsp').href = linkWsp(mensaje);
+    const mail = document.getElementById('v-mail');
+    mail.href = linkCorreo(`Consulta: ${titulo(p)}`, mensaje);
+    if (escritorio) { mail.target = '_blank'; mail.rel = 'noopener'; }
+    ficha.showModal();
+    ficha.scrollTop = 0;
+  }
+  grilla.addEventListener('click', e => {
+    const b = e.target.closest('.abrir');
+    if (b) abrir(enStock.find(p => p.id === b.dataset.id));
+  });
+  document.getElementById('cerrar').addEventListener('click', () => ficha.close());
+  /* tocar fuera de la ficha la cierra */
+  ficha.addEventListener('click', e => { if (e.target === ficha) ficha.close(); });
+
+  filtrar();
   document.getElementById('anio').textContent = new Date().getFullYear();
 
   /* copiar el correo: sirve aunque el navegador no abra la app de correo */
