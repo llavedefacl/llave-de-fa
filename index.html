@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>llave de fa.</title>
-<meta name="claude:search" content="Tienda de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; un cartel negro pegado con cinta que dice pronto llegará stock; un buscador por palabras y carpetas de categorías (accesorios, que se abre en uñetas, cables y capotrastes; y cuerdas); productos en stock como fundas de vinilo: uñeta por unidad, cable para guitarra de 3 m trenzado negro y amarillo, capotraste plateado, cuerdas alternativas G5 de D'Addario EXL120, Ernie Ball Earthwood Medium Light y Ernie Ball Regular Slinky, con un sticker redondo negro que dice G5 en la funda; productos sin stock (cuerdas D'Addario NYXL, EZ910 y XT) al final, con un cartel rojo de letras blancas que dice sin stock sobre la funda y la opción de preguntar cuándo llega por WhatsApp, Instagram o Facebook; al tocar uno se abre su ficha con descripción y botones para escribir por WhatsApp, Instagram, Facebook, Gmail o llamar; un botón verde de WhatsApp flotante y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir. Parecida al sitio de una tienda de música independiente.">
+<meta name="claude:search" content="Tienda de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; un cartel negro pegado con cinta que dice pronto llegará stock; un buscador por palabras y carpetas de categorías (accesorios, que se abre en uñetas, cables y capotrastes; y cuerdas); productos como fundas de vinilo: uñeta por unidad, cable para guitarra de 3 m trenzado negro y amarillo, capotraste plateado, cuerdas alternativas G5 de D'Addario EXL120, Ernie Ball Earthwood Medium Light y Ernie Ball Regular Slinky, con un sticker redondo negro que dice G5 en la funda; todos están sin stock, con un cartel rojo de letras blancas que dice sin stock cruzado sobre la funda y la opción de preguntar cuándo llega; al tocar uno se abre su ficha con descripción y botones para preguntar por WhatsApp, Instagram o Facebook; un botón verde de WhatsApp flotante y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir. Parecida al sitio de una tienda de música independiente.">
 <meta name="description" content="llave de fa.: puro tono real. Cuerdas y accesorios para guitarra: uñetas, cables y capotrastes.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="img/favicon.png">
@@ -366,13 +366,14 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
 
   /* Catálogo.
      stock: true  -> disponible.
-     stock: false -> se muestra al final con el cartel rojo "sin stock" y la opción de preguntar cuándo llega
+     stock: false -> lleva el cartel rojo "sin stock" y la opción de preguntar cuándo llega
                      (whatsapp, instagram, facebook). cuando vuelva, cámbialo a true y el cartel desaparece.
+                     los sin stock van después de los disponibles.
      g5: true     -> cuerda alternativa G5: lleva el sello G5 en la funda y lo dice en la lista y en la ficha.
      cat: 'accesorios' o 'cuerdas'. sub (solo accesorios): 'uñetas', 'cables' o 'capotrastes'.
      claves: palabras extra para el buscador (sinónimos, cómo lo buscaría alguien). */
   const productos = [
-    { id: 'uneta', stock: true, cat: 'accesorios', sub: 'uñetas',
+    { id: 'uneta', stock: false, cat: 'accesorios', sub: 'uñetas',
       nombre: 'uñeta', img: 'img/uneta-unidad.png', w: 400, h: 480,
       alt: 'Una uñeta naranja con un diseño claro estampado',
       breve: 'colores y diseños variados · por unidad',
@@ -380,7 +381,7 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       specs: [['tipo', 'uñeta (púa) para guitarra'], ['forma', 'estándar'], ['colores', 'variados'], ['venta', 'por unidad']],
       claves: 'uñeta uñetas púa pua puas plumilla pick plectro accesorio' },
 
-    { id: 'cable-3m', stock: true, cat: 'accesorios', sub: 'cables',
+    { id: 'cable-3m', stock: false, cat: 'accesorios', sub: 'cables',
       nombre: 'cable para guitarra 3 m', img: 'img/cable-guitarra-3m.jpg', w: 432, h: 460,
       alt: 'Cable para guitarra con funda trenzada negra y amarilla, enrollado, con un plug recto y uno en L',
       breve: 'trenzado negro y amarillo · plug recto y en L',
@@ -388,7 +389,7 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       specs: [['tipo', 'cable de instrumento'], ['largo', '3 m (300 cm)'], ['plugs', '6,3 mm (1/4"), uno recto y uno en L'], ['funda', 'tela trenzada negra y amarilla'], ['venta', 'por unidad']],
       claves: 'cable cables plug jack 6.3 1/4 amplificador amp pedal pedalera tweed trenzado 3 metros instrumento bajo accesorio' },
 
-    { id: 'capotraste', stock: true, cat: 'accesorios', sub: 'capotrastes',
+    { id: 'capotraste', stock: false, cat: 'accesorios', sub: 'capotrastes',
       nombre: 'capotraste plateado', img: 'img/capotraste-plateado.jpg', w: 471, h: 471,
       alt: 'Capotraste metálico plateado de pinza con resorte',
       breve: 'metálico, de pinza con resorte · por unidad',
@@ -396,7 +397,7 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       specs: [['tipo', 'capotraste de pinza (gatillo)'], ['material', 'metal plateado'], ['guitarra', 'acústica y eléctrica'], ['venta', 'por unidad']],
       claves: 'capotraste capotrastes capo cejilla cejuela traste tono accesorio' },
 
-    { id: 'exl120', stock: true, g5: true, cat: 'cuerdas', marca: "D'Addario",
+    { id: 'exl120', stock: false, g5: true, cat: 'cuerdas', marca: "D'Addario",
       nombre: 'EXL120 09–42', img: 'img/daddario-exl120-09-42.jpg', w: 799, h: 900,
       alt: "Un paquete de cuerdas EXL120 09–42, con el logo XL morado",
       breve: 'eléctrica · super light 09–42',
@@ -404,7 +405,7 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       specs: [['modelo', "D'Addario EXL120"], ['versión', 'alternativa G5 (no original)'], ['guitarra', 'eléctrica'], ['calibre', '09–42 (super light)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
       claves: 'cuerda cuerdas electrica daddario exl exl120 xl nickel niquel super light 9 09 42' },
 
-    { id: 'earthwood-ml', stock: true, g5: true, cat: 'cuerdas', marca: 'Ernie Ball',
+    { id: 'earthwood-ml', stock: false, g5: true, cat: 'cuerdas', marca: 'Ernie Ball',
       nombre: 'Earthwood Medium Light', img: 'img/ernie-ball-earthwood-medium-light.jpg', w: 787, h: 900,
       alt: 'Un paquete de cuerdas Earthwood Medium Light 12–54, dorado y café',
       breve: 'acústica · bronce 80/20 · 12–54',
@@ -412,33 +413,13 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       specs: [['modelo', 'Ernie Ball Earthwood Medium Light'], ['versión', 'alternativa G5 (no original)'], ['guitarra', 'acústica'], ['calibre', '12–54 (medium light)'], ['material', 'bronce 80/20'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
       claves: 'cuerda cuerdas acustica ernie ball earthwood bronce 80/20 medium light 12 54' },
 
-    { id: 'regular-slinky', stock: true, g5: true, cat: 'cuerdas', marca: 'Ernie Ball',
+    { id: 'regular-slinky', stock: false, g5: true, cat: 'cuerdas', marca: 'Ernie Ball',
       nombre: 'Regular Slinky 10–46', img: 'img/ernie-ball-regular-slinky-10-46.jpg', w: 382, h: 432,
       alt: 'Un paquete verde de cuerdas Regular Slinky 10–46',
       breve: 'eléctrica · regular 10–46',
       desc: 'cuerdas para guitarra eléctrica de níquel enrollado, calibre regular 10–46, en versión alternativa G5 de las Regular Slinky de Ernie Ball. buen equilibrio entre tensión y comodidad, sirven para casi cualquier estilo, del rock al blues.',
       specs: [['modelo', 'Ernie Ball Regular Slinky'], ['versión', 'alternativa G5 (no original)'], ['guitarra', 'eléctrica'], ['calibre', '10–46 (regular)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
-      claves: 'cuerda cuerdas electrica ernie ball slinky regular nickel niquel 10 46' },
-
-    /* sin stock: salen con el cartel rojo. cuando lleguen, cambia stock a true */
-    { id: 'nyxl', stock: false, cat: 'cuerdas', marca: "D'Addario",
-      nombre: 'NYXL 08–38', img: 'img/nyxl-08-38.jpg', w: 800, h: 800,
-      alt: "Cuerdas D'Addario NYXL 08–38", breve: 'eléctrica · 08–38',
-      desc: 'calibre muy liviano para eléctrica: bends sin esfuerzo y digitación rápida.',
-      specs: [['marca', "D'Addario"], ['guitarra', 'eléctrica'], ['calibre', '08–38'], ['material', 'acero niquelado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
-      claves: 'cuerda cuerdas electrica daddario nyxl 08 38' },
-    { id: 'ez910', stock: false, cat: 'cuerdas', marca: "D'Addario",
-      nombre: 'EZ910 85/15', img: 'img/ez910-85-15-11-52.jpg', w: 800, h: 800,
-      alt: "Cuerdas D'Addario EZ910 85/15", breve: 'acústica · 11–52',
-      desc: 'sonido lleno y brillante para acústica. hechas en EE. UU.',
-      specs: [['marca', "D'Addario"], ['guitarra', 'acústica'], ['calibre', '11–52 (light)'], ['material', 'bronce 85/15'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
-      claves: 'cuerda cuerdas acustica daddario ez910 bronce 11 52' },
-    { id: 'xt', stock: false, cat: 'cuerdas', marca: "D'Addario",
-      nombre: 'XT 80/20', img: 'img/xt-80-20-11-52.jpg', w: 800, h: 800,
-      alt: "Cuerdas D'Addario XT 80/20", breve: 'acústica · 11–52',
-      desc: 'recubiertas para durar más sin perder el tacto natural.',
-      specs: [['marca', "D'Addario"], ['guitarra', 'acústica'], ['calibre', '11–52'], ['material', 'bronce 80/20 con recubrimiento'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
-      claves: 'cuerda cuerdas acustica daddario xt bronce recubiertas 11 52' }
+      claves: 'cuerda cuerdas electrica ernie ball slinky regular nickel niquel 10 46' }
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
