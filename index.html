@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>llave de fa.</title>
-<meta name="claude:search" content="Tienda de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; un cartel negro pegado con cinta que dice pronto llegará stock; un buscador por palabras y carpetas de categorías (accesorios, que se abre en uñetas, cables y capotrastes; y cuerdas); productos en stock como fundas de vinilo: uñeta por unidad, cable para guitarra de 3 m trenzado negro y amarillo, capotraste plateado, cuerdas D'Addario EXL120, Ernie Ball Earthwood Medium Light y Ernie Ball Regular Slinky; al tocar uno se abre su ficha con descripción y botones para escribir por WhatsApp, Instagram, Facebook, Gmail o llamar; un botón verde de WhatsApp flotante y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir. Parecida al sitio de una tienda de música independiente.">
+<meta name="claude:search" content="Tienda de la marca llave de fa.: portada negra con su logo circular neón rosa y celeste (una llave de fa entre ondas de sonido, con el texto puro tono real) y el eslogan puro tono real; un cartel negro pegado con cinta que dice pronto llegará stock; un buscador por palabras y carpetas de categorías (accesorios, que se abre en uñetas, cables y capotrastes; y cuerdas); productos en stock como fundas de vinilo: uñeta por unidad, cable para guitarra de 3 m trenzado negro y amarillo, capotraste plateado, cuerdas alternativas G5 de D'Addario EXL120, Ernie Ball Earthwood Medium Light y Ernie Ball Regular Slinky, con un sticker redondo negro que dice G5 en la funda; al tocar uno se abre su ficha con descripción y botones para escribir por WhatsApp, Instagram, Facebook, Gmail o llamar; un botón verde de WhatsApp flotante y un cierre con contacto. Estética emo indie sobria en beige, blanco y negro, con letra serif y de máquina de escribir. Parecida al sitio de una tienda de música independiente.">
 <meta name="description" content="llave de fa.: puro tono real. Cuerdas y accesorios para guitarra: uñetas, cables y capotrastes.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="img/favicon.png">
@@ -115,6 +115,12 @@ h2{margin:0;font:400 clamp(2.25rem,1.5rem + 2.4vw,3.25rem)/1.05 var(--serif);let
 .funda img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(22,20,18,.22))}
 .disco{position:absolute;top:3%;left:16.7%;display:block;width:71.4%;aspect-ratio:1;border-radius:50%;background:var(--vinilo);box-shadow:0 12px 24px -16px rgba(0,0,0,.7);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .abrir:hover .disco,.abrir:focus-visible .disco{transform:translateX(15%) rotate(60deg)}
+/* sello G5: el sticker redondo pegado en el plástico de la funda */
+.funda{container-type:inline-size}
+.sello{position:absolute;top:-5cqw;right:-7cqw;z-index:2;display:grid;place-items:center;width:max(30cqw,44px);aspect-ratio:1;border-radius:50%;background:var(--tinta);color:#fff;font:400 max(12cqw,18px)/1 var(--serif);letter-spacing:-.02em;box-shadow:inset 0 0 0 2px var(--tinta),inset 0 0 0 3px rgba(239,232,219,.6),0 8px 14px -8px rgba(0,0,0,.7);transform:rotate(-10deg)}
+.sello[hidden],.alt-g5[hidden]{display:none}
+.breve b{color:var(--tinta)}
+.alt-g5{display:inline-flex;align-items:center;padding:6px 12px 5px;border:1px solid var(--tinta);border-radius:999px;font:700 13px/1 var(--mono)}
 .ruta{font-size:13px;line-height:1.4;color:var(--gris)}
 .nombre{font:400 clamp(1.4rem,1.1rem + 1.1vw,2.1rem)/1.05 var(--serif);letter-spacing:-.01em;text-wrap:balance}
 .breve{font-size:14px;line-height:1.45;color:var(--gris)}
@@ -321,11 +327,11 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
   <div class="ficha-in">
     <div class="media">
       <span class="disco" aria-hidden="true"></span>
-      <span class="funda"><img id="f-img" src="data:," alt=""></span>
+      <span class="funda"><img id="f-img" src="data:," alt=""><span class="sello" id="f-sello" aria-hidden="true" hidden>G5</span></span>
     </div>
     <div>
       <p class="ruta f-ruta" id="f-ruta"></p>
-      <span class="estado">disponible</span>
+      <span class="estado">disponible</span> <span class="alt-g5" id="f-g5" hidden>alternativa G5</span>
       <h3 id="f-nombre"></h3>
       <p class="f-desc" id="f-desc"></p>
       <dl class="specs" id="f-specs"></dl>
@@ -349,6 +355,7 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
   /* Catálogo.
      stock: true  -> se muestra en la página.
      stock: false -> no se muestra (queda guardado para cuando vuelva; cámbialo a true y aparece).
+     g5: true     -> cuerda alternativa G5: lleva el sello G5 en la funda y lo dice en la lista y en la ficha.
      cat: 'accesorios' o 'cuerdas'. sub (solo accesorios): 'uñetas', 'cables' o 'capotrastes'.
      claves: palabras extra para el buscador (sinónimos, cómo lo buscaría alguien). */
   const productos = [
@@ -369,35 +376,35 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       claves: 'cable cables plug jack 6.3 1/4 amplificador amp pedal pedalera tweed trenzado 3 metros instrumento bajo accesorio' },
 
     { id: 'capotraste', stock: true, cat: 'accesorios', sub: 'capotrastes',
-      nombre: 'capotraste plateado', img: 'img/capotraste-plateado.jpg', w: 256, h: 296,
+      nombre: 'capotraste plateado', img: 'img/capotraste-plateado.jpg', w: 471, h: 471,
       alt: 'Capotraste metálico plateado de pinza con resorte',
       breve: 'metálico, de pinza con resorte · por unidad',
       desc: 'capotraste metálico plateado, de pinza con resorte. se pone y se cambia de traste con una sola mano, así puedes tocar en otro tono sin cambiar las posiciones de los acordes. para guitarra acústica y eléctrica. se vende solo el capotraste, por unidad.',
       specs: [['tipo', 'capotraste de pinza (gatillo)'], ['material', 'metal plateado'], ['guitarra', 'acústica y eléctrica'], ['venta', 'por unidad']],
       claves: 'capotraste capotrastes capo cejilla cejuela traste tono accesorio' },
 
-    { id: 'exl120', stock: true, cat: 'cuerdas', marca: "D'Addario",
-      nombre: 'EXL120 09–42', img: 'img/daddario-exl120-09-42.jpg', w: 268, h: 316,
-      alt: "Un paquete de cuerdas D'Addario EXL120 con el logo XL morado",
+    { id: 'exl120', stock: true, g5: true, cat: 'cuerdas', marca: "D'Addario",
+      nombre: 'EXL120 09–42', img: 'img/daddario-exl120-09-42.jpg', w: 799, h: 900,
+      alt: "Un paquete de cuerdas EXL120 09–42, con el logo XL morado",
       breve: 'eléctrica · super light 09–42',
-      desc: 'cuerdas para guitarra eléctrica de níquel enrollado (nickel wound), calibre super light 09–42. tensión suave y sonido brillante: los bends salen sin esfuerzo y son muy cómodas para empezar. hechas en EE. UU.',
-      specs: [['marca', "D'Addario"], ['guitarra', 'eléctrica'], ['calibre', '09–42 (super light)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      desc: "cuerdas para guitarra eléctrica de níquel enrollado (nickel wound), calibre super light 09–42, en versión alternativa G5 de las EXL120 de D'Addario. tensión suave y sonido brillante: los bends salen sin esfuerzo y son muy cómodas para empezar.",
+      specs: [['modelo', "D'Addario EXL120"], ['versión', 'alternativa G5 (no original)'], ['guitarra', 'eléctrica'], ['calibre', '09–42 (super light)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
       claves: 'cuerda cuerdas electrica daddario exl exl120 xl nickel niquel super light 9 09 42' },
 
-    { id: 'earthwood-ml', stock: true, cat: 'cuerdas', marca: 'Ernie Ball',
-      nombre: 'Earthwood Medium Light', img: 'img/ernie-ball-earthwood-medium-light.jpg', w: 252, h: 352,
-      alt: 'Un paquete de cuerdas Ernie Ball Earthwood Medium Light, dorado y café',
+    { id: 'earthwood-ml', stock: true, g5: true, cat: 'cuerdas', marca: 'Ernie Ball',
+      nombre: 'Earthwood Medium Light', img: 'img/ernie-ball-earthwood-medium-light.jpg', w: 787, h: 900,
+      alt: 'Un paquete de cuerdas Earthwood Medium Light 12–54, dorado y café',
       breve: 'acústica · bronce 80/20 · 12–54',
-      desc: 'cuerdas para guitarra acústica de bronce 80/20, calibre medium light 12–54. sonido brillante y con cuerpo; un poco más gruesas que las light, para un rasgueo más lleno.',
-      specs: [['marca', 'Ernie Ball'], ['guitarra', 'acústica'], ['calibre', '12–54 (medium light)'], ['material', 'bronce 80/20'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      desc: 'cuerdas para guitarra acústica de bronce 80/20, calibre medium light 12–54, en versión alternativa G5 de las Earthwood de Ernie Ball. sonido brillante y con cuerpo; un poco más gruesas que las light, para un rasgueo más lleno.',
+      specs: [['modelo', 'Ernie Ball Earthwood Medium Light'], ['versión', 'alternativa G5 (no original)'], ['guitarra', 'acústica'], ['calibre', '12–54 (medium light)'], ['material', 'bronce 80/20'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
       claves: 'cuerda cuerdas acustica ernie ball earthwood bronce 80/20 medium light 12 54' },
 
-    { id: 'regular-slinky', stock: true, cat: 'cuerdas', marca: 'Ernie Ball',
-      nombre: 'Regular Slinky 10–46', img: 'img/ernie-ball-regular-slinky-10-46.jpg', w: 260, h: 336,
-      alt: 'Un paquete verde de cuerdas Ernie Ball Regular Slinky 10–46',
+    { id: 'regular-slinky', stock: true, g5: true, cat: 'cuerdas', marca: 'Ernie Ball',
+      nombre: 'Regular Slinky 10–46', img: 'img/ernie-ball-regular-slinky-10-46.jpg', w: 382, h: 432,
+      alt: 'Un paquete verde de cuerdas Regular Slinky 10–46',
       breve: 'eléctrica · regular 10–46',
-      desc: 'cuerdas para guitarra eléctrica de níquel enrollado, calibre regular 10–46: un clásico de Ernie Ball. buen equilibrio entre tensión y comodidad, sirven para casi cualquier estilo, del rock al blues.',
-      specs: [['marca', 'Ernie Ball'], ['guitarra', 'eléctrica'], ['calibre', '10–46 (regular)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
+      desc: 'cuerdas para guitarra eléctrica de níquel enrollado, calibre regular 10–46, en versión alternativa G5 de las Regular Slinky de Ernie Ball. buen equilibrio entre tensión y comodidad, sirven para casi cualquier estilo, del rock al blues.',
+      specs: [['modelo', 'Ernie Ball Regular Slinky'], ['versión', 'alternativa G5 (no original)'], ['guitarra', 'eléctrica'], ['calibre', '10–46 (regular)'], ['material', 'níquel enrollado'], ['venta', 'por unidad (1 juego de 6 cuerdas)']],
       claves: 'cuerda cuerdas electrica ernie ball slinky regular nickel niquel 10 46' },
 
     /* sin stock: no se muestran. cuando lleguen, cambia stock a true */
@@ -429,10 +436,11 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
 
   const enStock = productos.filter(p => p.stock);
   for (const p of enStock) {
-    p.texto = norm([p.nombre, p.marca, p.cat, p.sub, p.breve, p.claves, ...p.specs.map(s => s[1])].filter(Boolean).join(' '));
+    p.texto = norm([p.nombre, p.marca, p.cat, p.sub, p.breve, p.claves, p.g5 && 'alternativa alternativas g5', ...p.specs.map(s => s[1])].filter(Boolean).join(' '));
   }
   const ruta = p => [p.cat, p.sub].filter(Boolean).join(' / ') + (p.marca ? ' · ' + p.marca : '');
   const titulo = p => (p.marca ? p.marca + ' ' : '') + p.nombre;
+  const conVersion = p => titulo(p) + (p.g5 ? ' (alternativa G5)' : '');
 
   /* enlaces de contacto con el producto ya escrito en el mensaje */
   const escritorio = matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -454,11 +462,11 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
       <button class="abrir" type="button" data-id="${esc(p.id)}" aria-haspopup="dialog">
         <span class="media" aria-hidden="true">
           <span class="disco"></span>
-          <span class="funda"><img src="${esc(p.img)}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy" alt=""></span>
+          <span class="funda"><img src="${esc(p.img)}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy" alt="">${p.g5 ? '<span class="sello">G5</span>' : ''}</span>
         </span>
         <span class="ruta">${esc(ruta(p))}</span>
         <span class="nombre">${esc(p.nombre)}</span>
-        <span class="breve">${esc(p.breve)}</span>
+        <span class="breve">${p.g5 ? '<b>alternativa G5</b> · ' : ''}${esc(p.breve)}</span>
         <span class="ver">ver detalle <span aria-hidden="true">→</span></span>
       </button>
     </li>`).join('');
@@ -536,10 +544,12 @@ h3{margin:14px 0 12px;font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1.02 var(--seri
     document.getElementById('f-nombre').textContent = titulo(p);
     document.getElementById('f-desc').textContent = p.desc;
     document.getElementById('f-specs').innerHTML = p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
-    const mensaje = `Hola! Vi en la página: ${titulo(p)}. ¿Está disponible?`;
+    document.getElementById('f-sello').hidden = !p.g5;
+    document.getElementById('f-g5').hidden = !p.g5;
+    const mensaje = `Hola! Vi en la página: ${conVersion(p)}. ¿Está disponible?`;
     document.getElementById('v-wsp').href = linkWsp(mensaje);
     const mail = document.getElementById('v-mail');
-    mail.href = linkCorreo(`Consulta: ${titulo(p)}`, mensaje);
+    mail.href = linkCorreo(`Consulta: ${conVersion(p)}`, mensaje);
     if (escritorio) { mail.target = '_blank'; mail.rel = 'noopener'; }
     ficha.showModal();
     ficha.scrollTop = 0;
